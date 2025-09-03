@@ -17,7 +17,11 @@ function addTask() {
   inputBox.value = "";
   saveData();
 }
-
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Enter") {
+    addTask()
+  }
+});
 
 listContainer.addEventListener("click", function(e) {
   if (e.target.tagName === "LI") {
